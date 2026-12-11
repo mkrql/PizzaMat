@@ -1,0 +1,10 @@
+X:\prg\PizzaMat\PizzaMat\bin\Debug\PizzaMat.exe.config
+X:\prg\PizzaMat\PizzaMat\bin\Debug\PizzaMat.exe
+X:\prg\PizzaMat\PizzaMat\bin\Debug\PizzaMat.pdb
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.csproj.AssemblyReference.cache
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.Form1.resources
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.Properties.Resources.resources
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.csproj.GenerateResource.cache
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.csproj.CoreCompileInputs.cache
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.exe
+X:\prg\PizzaMat\PizzaMat\obj\Debug\PizzaMat.pdb
